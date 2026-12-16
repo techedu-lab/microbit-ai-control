@@ -4,7 +4,7 @@
 이미지·포즈·손모양·사물·얼굴·음성 6가지 인식과 센서 데이터 시각화를 제공하며,
 인식 결과를 Web Bluetooth(UART)로 micro:bit에 전달합니다.
 
-**[▶ 바로 사용하기](https://qksrhrrltnf-ctrl.github.io/microbit-ai-control/)**
+**[▶ 바로 사용하기](https://techedu-lab.github.io/microbit-ai-control/)**
 
 ![허브 화면](docs/screenshot-home.png)
 
@@ -158,7 +158,7 @@ light=123,temp=25\n     한 줄에 여러 값
 빌드 과정이 없으므로 저장소를 그대로 올리면 됩니다.
 
 ```bash
-git clone https://github.com/qksrhrrltnf-ctrl/microbit-ai-control.git
+git clone https://github.com/techedu-lab/microbit-ai-control.git
 cd microbit-ai-control
 git remote set-url origin https://github.com/<사용자명>/<저장소명>.git
 git push -u origin main
