@@ -21,7 +21,7 @@
      ============================================================ */
   var CREDIT = {
     author: 'Robot_TECH',
-    githubUrl: 'https://github.com/qksrhrrltnf-ctrl/microbit-ai-control'
+    githubUrl: 'https://github.com/techedu-lab/microbit-ai-control'
   };
 
   var Core = {};
